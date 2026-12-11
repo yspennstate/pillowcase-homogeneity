@@ -1,0 +1,9 @@
+Deterministic enumeration; seed=none; decimal precision=1000; peak budget=32 MiB.
+origin grid=101x101 radius=1/24 counts n=1,2,3: [57, 25, 9]; fixed two-torsion points at n=1: 1
+A=((2, 1), (1, 1)) denominator=29 delta=0.5 period=7 T=7 blocks=1..4 sampled_observations=6444 max(distance/delta)=0.14717450
+A=((2, 1), (1, 1)) denominator=987 delta=0.01 period=16 T=16 blocks=1..4 sampled_observations=14382 max(distance/delta)=0.17826556
+A=((3, 2), (1, 1)) denominator=43 delta=0.25 period=11 T=11 blocks=1..4 sampled_observations=9972 max(distance/delta)=0.15772512
+A=((-1, 2), (-3, 5)) denominator=53 delta=0.25 period=9 T=9 blocks=1..4 sampled_observations=8208 max(distance/delta)=0.19595845
+A=((962, 31), (31, 1)) denominator=31 delta=0.5 period=1 T=1 blocks=1..4 sampled_observations=1152 max(distance/delta)=0.12707808
+A=((962, 31), (31, 1)) denominator=31 delta=0.5 period=1 T=2 blocks=1..4 sampled_observations=2034 max(distance/delta)=0.12707793
+All assertions passed.
