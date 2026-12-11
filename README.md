@@ -1,6 +1,10 @@
 # The pillowcase pseudo-Anosov map has a non-homogeneous measure of maximal entropy
 
-Yitzchak Shmalo, The Hebrew University of Jerusalem
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25093486.svg)](https://doi.org/10.5281/zenodo.25093486)
+
+Author: Yitzchak Shmalo, The Hebrew University of Jerusalem.
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25093486
 
 ## Abstract
 
