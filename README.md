@@ -12,7 +12,7 @@ Let $A$ be a hyperbolic matrix in $SL(2,\mathbb Z)$ and let $g_A$ be the pseudo-
 
 ## Files
 
-- `pillowcase-homogeneity.tex`, `pillowcase-homogeneity.pdf`: the paper.
+- `pillowcase-homogeneity.tex`, [`pillowcase-homogeneity.pdf`](pillowcase-homogeneity.pdf): the paper.
 - `check_small.py`: tests both bounds of Theorem 3 on small cases (Python 3, standard library only); its output is `SMALL_CASES.log`.
 
 The question answered is Question 4 of B. Carvalho, P. Oprocha and E. Rego, *Continuum-wise hyperbolicity, periodic shadowing, and measures of maximal entropy*, Nonlinearity 39 (2026), 055019, arXiv:2503.08991.
